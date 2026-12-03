@@ -1,22 +1,6 @@
 {
   "version": 1,
   "deliveries": {
-    "2026-10-18:morning": {
-      "status": "success",
-      "slot": "morning",
-      "source": "watchdog",
-      "run_id": "39093078725",
-      "run_url": "https://github.com/Aolyus/trendradar-daily/actions/runs/39093078725",
-      "success_at": "2026-10-18T11:18:15.580063+08:00"
-    },
-    "2026-10-18:afternoon": {
-      "status": "success",
-      "slot": "afternoon",
-      "source": "watchdog",
-      "run_id": "39110858196",
-      "run_url": "https://github.com/Aolyus/trendradar-daily/actions/runs/39110858196",
-      "success_at": "2026-10-18T16:18:13.728429+08:00"
-    },
     "2026-10-19:morning": {
       "status": "success",
       "slot": "morning",
@@ -736,6 +720,14 @@
       "run_id": "46839998320",
       "run_url": "https://github.com/Aolyus/trendradar-daily/actions/runs/46839998320",
       "success_at": "2026-12-02T16:18:44.703046+08:00"
+    },
+    "2026-12-03:morning": {
+      "status": "success",
+      "slot": "morning",
+      "source": "watchdog",
+      "run_id": "47026551057",
+      "run_url": "https://github.com/Aolyus/trendradar-daily/actions/runs/47026551057",
+      "success_at": "2026-12-03T11:18:48.025142+08:00"
     }
   }
 }
