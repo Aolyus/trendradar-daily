@@ -712,6 +712,14 @@
       "run_id": "51715704624",
       "run_url": "https://github.com/Aolyus/trendradar-daily/actions/runs/51715704624",
       "success_at": "2026-12-25T11:18:00.035911+08:00"
+    },
+    "2026-12-25:afternoon": {
+      "status": "success",
+      "slot": "afternoon",
+      "source": "watchdog",
+      "run_id": "51753917493",
+      "run_url": "https://github.com/Aolyus/trendradar-daily/actions/runs/51753917493",
+      "success_at": "2026-12-25T16:18:13.263872+08:00"
     }
   }
 }
